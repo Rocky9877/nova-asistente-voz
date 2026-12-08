@@ -1,0 +1,42 @@
+{
+  "nombre": "Nova",
+  "palabra_activacion": "nova",
+  "variantes_al_empezar": [
+    "no va",
+    "nueva"
+  ],
+  "voz": "pocket",
+  "imitar_voz": null,
+  "velocidad": 1.2,
+  "tono": 1.0,
+  "segundos_de_conversacion": 20,
+  "transcriptor_preciso": "faster-whisper-large-v3-turbo",
+  "transcriptor_dictado": "faster-whisper-large-v3-turbo",
+  "hilos_transcriptor": 8,
+  "oido_de_nvidia": false,
+  "modelo_oido_nvidia": "parakeet_tdt_0_6b",
+  "idiomas": [
+    "es",
+    "en",
+    "fr",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "ru",
+    "hi"
+  ],
+  "microfono": null,
+  "esfera": true,
+  "esfera_solo_al_llamarla": true,
+  "ventana_negra_al_llamarla": false,
+  "aura": true,
+  "sonidos": true,
+  "cortar_con_la_voz": true,
+  "guardar_frases": false,
+  "ia_para_entender": true,
+  "ia_de_pago": false,
+  "proveedor_de_pago": "nvidia",
+  "modelo_de_pago": null,
+  "conversacion": true
+}

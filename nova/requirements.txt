@@ -1,0 +1,26 @@
+vosk==0.3.45
+pypdf==7.3.0
+python-docx==1.2.0
+openpyxl==3.1.5
+sounddevice==0.5.6
+winrt-runtime==4.2.1
+winrt-Windows.Media.SpeechSynthesis==4!10.0.28000.2957
+winrt-Windows.Storage.Streams==4!10.0.28000.2957
+winrt-Windows.Foundation==4!10.0.28000.2957
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957
+faster-whisper==1.2.1
+# Opcional: el oído de NVIDIA (Parakeet, por internet). Solo se usa con "oido_de_nvidia": true
+nvidia-riva-client==2.28.0
+# Voz: Piper dice las frases y OpenVoice (con PyTorch) les pone el timbre imitado
+piper-tts==1.9.0
+torch==2.15.0
+av==19.0.2
+# Voz clonada (la que usa Nova): Pocket TTS de Kyutai; el modelo va aparte en modelos/pocket/spanish
+pocket-tts==4.0.1
+# Ver y tocar la pantalla: la accesibilidad de Windows (UI Automation) y el OCR de Windows
+comtypes==1.5.0
+winrt-Windows.Media.Ocr==4!10.0.28000.2957
+winrt-Windows.Graphics.Imaging==4!10.0.28000.2957
+winrt-Windows.Globalization==4!10.0.28000.2957
+# Orquestación de los encargos de Nova Core
+langgraph==1.2.25
