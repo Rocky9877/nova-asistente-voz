@@ -1,0 +1,45 @@
+# Entorno de Python (se recrea con pip install -r requirements.txt)
+nova/.venv/
+__pycache__/
+*.pyc
+
+# Modelos descargados (pesan mucho y se vuelven a bajar solos)
+nova/modelos/
+
+# Grabación de voz para clonar y lo que se calcula a partir de ella (personal)
+nova/voces/
+
+# Lo que se genera o se borra solo al usar Nova
+nova/frases_oidas/
+nova/registro.txt
+nova/salida.txt
+nova/avisos.json
+nova/aprendidas.json
+nova/respuestas.json
+# Lo que Nova recuerda de quien la usa ("recuerda que..."): personal
+nova/memoria.json
+# Lo que Nova ya ha dicho en otros idiomas (puede llevar lo que recuerda): personal
+nova/traducciones.json
+# Contactos, notas, rutinas y ciudad del tiempo: personales
+nova/contactos.json
+nova/notas.json
+nova/Notas de Nova.md
+nova/rutinas.json
+nova/tiempo.json
+# La clave de la IA de pago (Gemini, Groq, OpenAI...): es como una contraseña
+nova/clave_ia.txt
+
+# Ajustes del editor Obsidian (no es parte del proyecto)
+.obsidian/
+
+# Copias de registros y audios para estudiar fallos (personal)
+nova/registros_guardados/
+
+# Clave de la IA de pago (Anthropic) y registro de gasto
+nova/clave_anthropic.txt
+nova/gasto_ia.jsonl
+
+
+# Copias de recuperación y registros de desarrollo
+Recuperacion-*.zip
+codex-*.log
